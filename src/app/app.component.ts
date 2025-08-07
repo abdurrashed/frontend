@@ -1,7 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
+
+
 @Component({
+  standalone: true,
   selector: 'app-root',
   imports: [RouterOutlet],
   templateUrl: './app.component.html',
@@ -10,3 +13,4 @@ import { RouterOutlet } from '@angular/router';
 export class AppComponent {
   title = 'Web';
 }
+ 
